@@ -2,8 +2,6 @@
 
 Script Bash interativo com opções para instalar ferramentas e pacotes em sistemas baseados em Arch Linux.
 
-> **Atenção:** o script ainda contém erros de sintaxe e não deve ser executado até que eles sejam corrigidos. Veja a seção [Problemas conhecidos](#problemas-conhecidos).
-
 ## Opções do menu
 
 O script apresenta estas opções:
@@ -28,5 +26,5 @@ Os comandos de instalação usam `pacman` e `sudo`. O usuário precisa ter privi
 Depois de corrigir o script:
 
 ```bash
-chmod +x nome-do-script.sh
+chmod +x Utilitario.sh
 ./nome-do-script.sh
