@@ -1,4 +1,4 @@
-# Utilitários Pró Linux
+# Utilitários Pro Linux
 
 Script Bash interativo com opções para instalar ferramentas e pacotes em sistemas baseados em Arch Linux.
 
