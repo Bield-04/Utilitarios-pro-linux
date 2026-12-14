@@ -1,5 +1,6 @@
 #!/bin/bash
 
+# Aqui é a TUI
 echo "---Script-De-Utilitarios-Pro-Linux---"
 echo
 echo "---Escolha-as-opcoes---"
@@ -11,8 +12,10 @@ echo "4 - Instalar player de musica"
 echo "5 - Atualizar e sair"
 echo
 
+# Aqui criamos a variavel pra nos usarmos de referencia
 read -r -p "Escolha: " Escolha
 
+#Aqui a logica toda acontece
 if [ "$Escolha" = "1" ]; then
 
     echo "Atualizando o sistema..."
